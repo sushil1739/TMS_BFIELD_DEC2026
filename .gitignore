@@ -1,0 +1,29 @@
+# Python environments and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Original magnetic-field datasets
+inputs/
+Data/
+*.fld
+
+# Large generated mapper data
+output/
+*.root
+*.npz
+*.npy
+
+# Local configuration and temporary files
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+
+# Unreviewed incoming datasets
+/incoming/
+
+# Local code backups
+*.bak*
