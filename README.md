@@ -1,5 +1,8 @@
 # DUNE TMS Magnetic-Field Mapper
 
+> **December 2026 update:** The current 30/40/50 kA source-derived gridded mapper workflow is documented in [Current December 2026 mapper workflow](docs/CURRENT_DEC2026_MAPPER_WORKFLOW.md). The older scripts and figures below are historical research references. The current field is **not yet certified for edep-sim**.
+
+
 ## Overview
 
 This project develops a three-dimensional magnetic-field mapper
