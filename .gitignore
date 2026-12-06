@@ -27,3 +27,11 @@ output/
 
 # Local code backups
 *.bak*
+
+# Updated December 2026 data and generated analysis outputs
+/extracted/
+/plots/
+*.zip
+*.tar.gz
+*.7z
+*.csv.bak
